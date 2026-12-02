@@ -1,0 +1,36 @@
+{
+    "version": "1.0.7",
+    "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+    "homepage": "https://github.com/gelenmedya/rustyfiles",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.0.7/rustyfiles-win-Portable.zip",
+            "hash": "90d221abcea5587a969eb20f485333b0f466399bd3c54e99dc6021a19114beae"
+        },
+        "arm64": {
+            "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.0.7/rustyfiles-win-arm64-Portable.zip",
+            "hash": "63f0ac214c018fe6f3be95f75327dcbc0cdf9440dd6367865f1a0b0abcef7593"
+        }
+    },
+    "bin": "rustyfiles.exe",
+    "shortcuts": [
+        [
+            "rustyfiles.exe",
+            "rustyfiles"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/gelenmedya/rustyfiles"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v$version/rustyfiles-win-Portable.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v$version/rustyfiles-win-arm64-Portable.zip"
+            }
+        }
+    }
+}
