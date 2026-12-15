@@ -1,0 +1,31 @@
+{
+    "version": "0.22.0",
+    "description": "Open-source Hermes Agent desktop app (experimental): chat, approve commands, and manage your self-hosted Hermes gateway.",
+    "homepage": "https://github.com/Giton22/kyllene",
+    "license": "MIT",
+    "notes": "Experimental desktop build of Kyllene. Connects to your own Hermes gateway; there is no Kyllene server.",
+    "bin": "Kyllene.exe",
+    "shortcuts": [
+        [
+            "Kyllene.exe",
+            "Kyllene"
+        ]
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Giton22/kyllene/releases/download/v0.22.0/kyllene-desktop-0.22.0.msi",
+            "hash": "feaaa795d37feca053c5e33cc20cc3305b192514d46560119261f0ee86e845cb",
+            "extract_dir": "Kyllene"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/Giton22/kyllene"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Giton22/kyllene/releases/download/v$version/kyllene-desktop-$version.msi"
+            }
+        }
+    }
+}
