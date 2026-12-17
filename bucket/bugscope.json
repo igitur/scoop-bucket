@@ -1,0 +1,31 @@
+{
+    "version": "0.22.0",
+    "description": "Native GPUI graph visualizer for LadybugDB",
+    "homepage": "https://github.com/LadybugDB/bugscope",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/LadybugDB/bugscope/releases/download/v0.22.0/bugscope-0.22.0-x86_64-pc-windows-msvc-windows.zip",
+            "hash": "448890b0caa665ad07077c49844dd465bd8c5ff23b3afe1b43c012e301ee9161",
+            "extract_dir": "bugscope-0.22.0-x86_64-pc-windows-msvc-windows"
+        }
+    },
+    "bin": "bugscope.exe",
+    "shortcuts": [
+        [
+            "bugscope.exe",
+            "Bugscope"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/LadybugDB/bugscope"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/LadybugDB/bugscope/releases/download/v$version/bugscope-$version-x86_64-pc-windows-msvc-windows.zip",
+                "extract_dir": "bugscope-$version-x86_64-pc-windows-msvc-windows"
+            }
+        }
+    }
+}
