@@ -1,0 +1,36 @@
+{
+    "version": "0.10.1",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "homepage": "https://rusty-teams.app/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.10.1/rusty-teams-0.10.1-windows-amd64.exe#/rusty-teams.exe",
+            "hash": "a68fa075ebfe319b0d57d3c90ee13ad047063e36c5ac71c35dcd1f4eeb55b2c7"
+        },
+        "arm64": {
+            "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.10.1/rusty-teams-0.10.1-windows-arm64.exe#/rusty-teams.exe",
+            "hash": "35fa032cacdcd1454f20781bb7ca071ad4f5f10551a233de5c5384a3ed9d72ae"
+        }
+    },
+    "bin": "rusty-teams.exe",
+    "shortcuts": [
+        [
+            "rusty-teams.exe",
+            "Rusty Teams"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v$version/rusty-teams-$version-windows-amd64.exe#/rusty-teams.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v$version/rusty-teams-$version-windows-arm64.exe#/rusty-teams.exe"
+            }
+        }
+    }
+}
