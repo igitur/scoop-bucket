@@ -1,14 +1,14 @@
 {
-    "version": "2026.52.0",
+    "version": "2026.52.1",
     "description": "Truly independent web browser (unofficial Windows build)",
     "homepage": "https://github.com/LadybirdBrowser/ladybird",
     "license": "BSD-2-Clause",
     "notes": "Unofficial Windows build from https://github.com/ElRobaMichis/ladybird-browser-windows. Not affiliated with or endorsed by the Ladybird Browser Initiative; Ladybird does not officially support Windows yet. This build does not update itself.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ElRobaMichis/ladybird-browser-windows/releases/download/2026.52.0-windows/ladybird-2026.52.0-windows-x86_64-unofficial.zip",
-            "hash": "5ed22335eac7cbc6dcedb9788510bbdccf920a5de4393f5702adde3561989078",
-            "extract_dir": "ladybird-2026.52.0-windows-x86_64-unofficial"
+            "url": "https://github.com/ElRobaMichis/ladybird-browser-windows/releases/download/2026.52.1-windows/ladybird-2026.52.1-windows-x86_64-unofficial.zip",
+            "hash": "34dcaee5a725040ad67ee1a5c0322a4f4abe810155e06bf58bc09b0801edd16d",
+            "extract_dir": "ladybird-2026.52.1-windows-x86_64-unofficial"
         }
     },
     "bin": "bin\\ladybird.exe",
